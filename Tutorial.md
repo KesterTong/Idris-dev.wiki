@@ -66,7 +66,7 @@ with
 Idris> strIndex (show 31415926535) 5
 '9' : Char
 ```
-In the first case, Idris thinks you are trying to call strIndex with four values, which is an error.  In the second case, the brackets show that you are calling idris with two arguments, ```show 31415926535``` and ```5```.
+In the first case, Idris thinks you are trying to call strIndex with four values, which is an error.  In the second case, the brackets show that you are calling ```strIndex``` with two arguments, ```show 31415926535``` and ```5```.
 
 ### A Note on Currying
 Even though we talk about functions with multiple arguments, actually there is no such concept in Idris.  Functions with multiple arguments can be described as functions with one argument, by the procedure known as *currying*.  For example the function ```strIndex``` has type ```String -> Int -> Char```.  This is shorthand for ```String -> (Int -> Char)``` which means a function that takes a ```String``` and returns a function that takes and ```Int``` and returns a ```Char```.
